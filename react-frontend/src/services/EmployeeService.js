@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const EMPLOYEE_API_BASE_URL = "http://localhost:8070/api/employees";
+const EMPLOYEE_API_BASE_URL = "http://13.235.58.130:8070/api/employees";
 
 class EmployeeService{
 
